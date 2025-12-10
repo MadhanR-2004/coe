@@ -1,0 +1,49 @@
+{
+  "provisional": [
+    {
+      "id": "provisional_20250825_100245",
+      "display_name": "Provisional - Unknown Course 20250825_100245",
+      "original_filename": "MCA - Provisional Results.pdf",
+      "filename": "provisional_marks_20250825_100245.xlsx",
+      "file_path": "uploads\\provisional\\provisional_marks_20250825_100245.xlsx",
+      "download_filename": "provisional_marks_20250825_100245.xlsx",
+      "created_at": "2025-08-25T10:02:45.719186",
+      "total_records": 63,
+      "columns": [
+        "Register_No",
+        "Student_Name",
+        "P23MAT101F_SEE",
+        "P23MCA101_SEE",
+        "P23MCA102_SEE",
+        "P23MCA103_SEE",
+        "P23MCA104_SEE",
+        "P23MCA106_SEE",
+        "P23MCA107_SEE",
+        "P23MCA108_SEE",
+        "GENTCT_SEE",
+        "Course"
+      ],
+      "course": "Unknown Course"
+    }
+  ],
+  "dummy": [],
+  "omr": [
+    {
+      "id": "omr_20250909_121122",
+      "display_name": "OMR Sheet 20250909_121122",
+      "original_filename": "P23MCA102 - OMR.pdf",
+      "filename": "omr_marks_20250909_121122.xlsx",
+      "file_path": "uploads\\omr\\omr_marks_20250909_121122.xlsx",
+      "download_filename": "omr_marks_20250909_121122.xlsx",
+      "created_at": "2025-09-09T12:11:23.744420",
+      "total_records": 62,
+      "columns": [
+        "SNo",
+        "Dummy_Number",
+        "Marks",
+        "Course",
+        "Page"
+      ]
+    }
+  ]
+}
